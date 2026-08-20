@@ -35,3 +35,5 @@ console.log(dato12);
 console.log(dato13);
 console.log(dato14);
 console.log(dato15);
+
+console.log(10%3);
